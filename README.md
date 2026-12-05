@@ -1,4 +1,4 @@
-# Forecasting daily electricity demand in PJM East (1–7 days ahead)
+# Forecasting daily electricity demand in PJM East
 
 
 We forecast the **daily average electricity load (MW) of the PJM East region** one to seven days ahead, using 16.6 years of
