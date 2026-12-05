@@ -52,6 +52,6 @@ released under CC0 (public domain); original source PJM Interconnection. The PJM
 
 ## Collaboration
 
-* `main` holds the reviewed versions; each member works on a branch (`eda`, `m1-sarimax`, `m2-lightgbm`, `m3-mlp`) and merges via pull request.
+* `main` holds the reviewed versions; each member works on a branch and merges via pull request.
 * Changes to `src/common.py` (the agreed protocol) need approval from all three members.
 * Notebooks are committed with outputs so that results can be read on GitHub without re-running.
