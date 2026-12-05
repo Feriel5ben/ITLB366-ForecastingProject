@@ -7,10 +7,10 @@ each member implements a different model type.
 
 | notebook | owner | content |
 |---|---|---|
-| [`notebooks/01_joint_eda_problem_definition.ipynb`](notebooks/01_joint_eda_problem_definition.ipynb) | group | EDA, preprocessing, problem definition, validation strategy, group comparison and discussion |
-| [`notebooks/02_member1_sarimax.ipynb`](notebooks/02_member1_sarimax.ipynb) | Khadija naili| SARIMA errors + annual Fourier terms + holiday dummy (dynamic harmonic regression) |
-| [`notebooks/03_member2_lightgbm.ipynb`](notebooks/03_member2_lightgbm.ipynb) | Feriel bennoui  | LightGBM, direct strategy (one model per horizon) |
-| [`notebooks/04_member3_mlp.ipynb`](notebooks/04_member3_mlp.ipynb) | Ramu Karthik | Multilayer perceptron, multi-output (MIMO), seed ensemble |
+| [`notebooks/01_joint_eda_problem_definition.ipynb`]| group | EDA, preprocessing, problem definition, validation strategy, group comparison and discussion |
+| [`notebooks/02_member1_sarimax.ipynb`] | Khadija naili| SARIMA errors + annual Fourier terms + holiday dummy (dynamic harmonic regression) |
+| [`notebooks/03_member2_lightgbm.ipynb`] | Feriel bennoui  | LightGBM, direct strategy (one model per horizon) |
+| [`notebooks/04_member3_mlp.ipynb`] | Ramu Karthik | Multilayer perceptron, multi-output (MIMO), seed ensemble |
 
 ## Agreed set-up (implemented in `src/common.py`)
 
